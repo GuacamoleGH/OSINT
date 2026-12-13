@@ -1839,5 +1839,73 @@
     "instructions": "Escribe el nombre de usuario de GitHub para desplegar el perfil analizado con sus metadatos.",
     "lastReviewed": null,
     "status": "active"
+  },
+  {
+    "id": "usersearch",
+    "name": "UserSearch",
+    "slug": "usersearch",
+    "description": "Investigación de nombres de usuario, correos y teléfonos con fuentes de datos premium integradas en una sola plataforma.",
+    "longDescription": "Permite consultar fuentes integradas desde un mismo espacio de trabajo para revisar la exposición propia, corroborar identidades en investigaciones autorizadas y organizar pistas. Algunas búsquedas de nombres de usuario no requieren cuenta; el acceso completo requiere una cuenta y los datos premium son de pago. Las coincidencias deben contrastarse con las fuentes originales.",
+    "url": "https://usersearch.com/",
+    "categories": [
+      "socmint"
+    ],
+    "investigateBy": [
+      "username",
+      "email",
+      "phone"
+    ],
+    "subcategories": [
+      "alias",
+      "correo",
+      "telefono"
+    ],
+    "tags": [
+      "usersearch",
+      "username",
+      "email",
+      "telefono",
+      "investigacion"
+    ],
+    "synonyms": [
+      "user search",
+      "buscar alias",
+      "investigacion de correo"
+    ],
+    "type": "web",
+    "pricing": "freemium",
+    "pricingDetails": "Algunas consultas de nombres de usuario sin cuenta; acceso completo con cuenta y datos premium de pago.",
+    "access": "registration",
+    "geographicScope": [
+      "global"
+    ],
+    "platforms": [
+      "web"
+    ],
+    "difficulty": "beginner",
+    "featured": false,
+    "verified": false,
+    "verification": {
+      "linkChecked": true,
+      "infoChecked": true,
+      "functionalityChecked": false,
+      "pricingChecked": true
+    },
+    "verificationNotes": "Revisión documental y del enlace el 2026-12-13. Se revisaron la descripción pública y las condiciones generales de acceso; no se realizaron consultas de pago ni se verificaron la precisión o la cobertura de los resultados. Pendiente de verificación funcional.",
+    "registrationRequired": true,
+    "apiKeyRequired": false,
+    "limitations": [
+      "El acceso completo requiere una cuenta; algunas consultas de nombres de usuario son accesibles sin registro.",
+      "Los datos premium son de pago.",
+      "La cobertura y la actualización dependen de cada fuente integrada.",
+      "Una coincidencia de alias no demuestra por sí sola que dos perfiles pertenezcan a la misma persona."
+    ],
+    "useCases": [
+      "Revisar la exposición pública de cuentas propias.",
+      "Corroborar pistas de identidad en investigaciones autorizadas."
+    ],
+    "instructions": "Selecciona el tipo de búsqueda en la página principal e introduce un identificador que tengas autorización para investigar. Revisa las condiciones de acceso antes de usar fuentes premium y contrasta los resultados con sus fuentes.",
+    "lastReviewed": null,
+    "status": "active"
   }
 ]
